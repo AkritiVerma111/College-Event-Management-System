@@ -1,0 +1,2 @@
+Login Module
+This module allows students and administrators to log in securely using their registered email and password.
