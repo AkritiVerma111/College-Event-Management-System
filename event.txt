@@ -1,0 +1,2 @@
+Event Management Module
+This module allows administrators to create, update, delete, and manage college events.
